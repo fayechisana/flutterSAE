@@ -1,18 +1,18 @@
+import 'package:firstapp/game.dart';
 import 'package:firstapp/game_cell.dart';
 import 'package:flutter/material.dart';
 
 class Home extends StatelessWidget {
   var games = [
-    GameCell("lib/assets/dmc5.jpg", "200 TND", "devils may cry"),
-    GameCell("lib/assets/fifa.jpg", "300 TND", "FIFA"),
-    GameCell("lib/assets/minecraft.jpg", "440 TND", "Mine craft"),
-    GameCell("lib/assets/nfs.jpg", "200 TND", "Need for speed"),
-    GameCell("lib/assets/minecraft.jpg", "440 TND", "Mine craft"),
-    GameCell("lib/assets/nfs.jpg", "200 TND", "Need for speed"),
-    GameCell("lib/assets/minecraft.jpg", "440 TND", "Mine craft"),
-    GameCell("lib/assets/nfs.jpg", "200 TND", "Need for speed"),
-    GameCell("lib/assets/minecraft.jpg", "440 TND", "Mine craft"),
-    GameCell("lib/assets/nfs.jpg", "200 TND", "Need for speed"),
+    GameCell(Game("lib/assets/dmc5.jpg", "devils may cry", "200 TND")),
+    GameCell(Game("lib/assets/fifa.jpg", "Fifa", "300 TND")),
+    GameCell(Game("lib/assets/minecraft.jpg", "MineCraft", "100 TND")),
+    GameCell(Game("lib/assets/nfs.jpg", "dNeed for speed", "200 TND")),
+    GameCell(Game("lib/assets/re8.jpg", "Resident evil", "200 TND")),
+    GameCell(Game("lib/assets/nfs.jpg", "dNeed for speed", "200 TND")),
+    GameCell(Game("lib/assets/re8.jpg", "Resident evil", "200 TND")),
+    GameCell(Game("lib/assets/nfs.jpg", "dNeed for speed", "200 TND")),
+    GameCell(Game("lib/assets/re8.jpg", "Resident evil", "200 TND")),
   ];
   Home({super.key});
 

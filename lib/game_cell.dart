@@ -1,8 +1,9 @@
+import 'package:firstapp/game.dart';
 import 'package:flutter/material.dart';
 
 class GameCell extends StatelessWidget {
-  String name, price, image;
-  GameCell(this.image, this.price, this.name, {super.key});
+  Game game;
+  GameCell(this.game, {super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -12,12 +13,12 @@ class GameCell extends StatelessWidget {
         child: Row(
           mainAxisAlignment: MainAxisAlignment.spaceAround,
           children: [
-            Image.asset(image, width: 200),
+            Image.asset(game.image, width: 200),
             Column(
               children: [
-                Text(name, style: TextStyle(color: Colors.black, fontSize: 16)),
+                Text(game.name, style: TextStyle(color: Colors.black, fontSize: 16)),
                 Text(
-                  price,
+                  game.price,
                   style: TextStyle(
                     color: Colors.black,
                     fontSize: 20,
