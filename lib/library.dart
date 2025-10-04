@@ -1,8 +1,9 @@
-import 'package:firstapp/assets/library_cell.dart';
+import 'package:firstapp/library_cell.dart';
 import 'package:firstapp/game.dart';
 import 'package:flutter/material.dart';
 
 class Library extends StatelessWidget {
+  static const String routeName = "/Library";
   var games = [
     Game("lib/assets/dmc5.jpg", "devils may cry", "200 TND"),
     Game("lib/assets/fifa.jpg", "Fifa", "300 TND"),

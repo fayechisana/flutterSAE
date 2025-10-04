@@ -2,9 +2,10 @@ import 'package:firstapp/game.dart';
 import 'package:flutter/material.dart';
 
 class Details extends StatefulWidget {
-  Game game;
+  static const String routeName = "/Details";
+  late Game game;
 
-  Details(this.game, {super.key});
+  Details({super.key});
 
   @override
   State<Details> createState() => _DetailsState();
@@ -15,6 +16,7 @@ class _DetailsState extends State<Details> {
 
   @override
   Widget build(BuildContext context) {
+    widget.game = ModalRoute.of(context)?.settings.arguments as Game;
     return Scaffold(
       appBar: AppBar(
         backgroundColor: Colors.blue,

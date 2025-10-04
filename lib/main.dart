@@ -1,7 +1,8 @@
-import 'package:firstapp/assets/library.dart';
 import 'package:firstapp/details.dart';
 import 'package:firstapp/game.dart';
 import 'package:firstapp/home.dart';
+import 'package:firstapp/library.dart';
+import 'package:firstapp/signup.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -34,7 +35,12 @@ class MyApp extends StatelessWidget {
         // tested with just a hot reload.
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: Details(Game("lib/assets/dmc5.jpg", "devils may cry", "200 TND")),
+      initialRoute: Home.routeName,
+      routes: {
+        Library.routeName: (context) => Library(),
+        Home.routeName: (context) => Home(),
+        Details.routeName: (context) => Details(),
+      },
     );
   }
 }

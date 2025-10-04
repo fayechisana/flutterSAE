@@ -3,6 +3,7 @@ import 'package:firstapp/game_cell.dart';
 import 'package:flutter/material.dart';
 
 class Home extends StatelessWidget {
+  static const routeName = "/Home";
   var games = [
     GameCell(Game("lib/assets/dmc5.jpg", "devils may cry", "200 TND")),
     GameCell(Game("lib/assets/fifa.jpg", "Fifa", "300 TND")),
