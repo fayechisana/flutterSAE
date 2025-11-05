@@ -1,5 +1,5 @@
-import 'package:firstapp/library_cell.dart';
-import 'package:firstapp/game.dart';
+import 'package:firstapp/Cells/library_cell.dart';
+import 'package:firstapp/Entities/game.dart';
 import 'package:flutter/material.dart';
 
 class Library extends StatelessWidget {

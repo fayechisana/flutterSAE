@@ -1,7 +1,8 @@
-import 'package:firstapp/customWidgetDecoration.dart';
+import 'package:firstapp/CustomWidget/customWidgetDecoration.dart';
 import 'package:flutter/material.dart';
 
 class Signup extends StatelessWidget {
+  static const routeName = "/Signup";
   late String username, email, password, birthdate, address;
   GlobalKey<FormState> currentKey = GlobalKey();
   Signup({super.key});

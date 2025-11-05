@@ -1,5 +1,5 @@
-import 'package:firstapp/details.dart';
-import 'package:firstapp/game.dart';
+import 'package:firstapp/screens/details.dart';
+import 'package:firstapp/Entities/game.dart';
 import 'package:flutter/material.dart';
 
 class GameCell extends StatelessWidget {

@@ -1,8 +1,9 @@
-import 'package:firstapp/details.dart';
-import 'package:firstapp/game.dart';
-import 'package:firstapp/home.dart';
-import 'package:firstapp/library.dart';
-import 'package:firstapp/signup.dart';
+import 'package:firstapp/NavBars/buttomNavBar.dart';
+import 'package:firstapp/screens/details.dart';
+import 'package:firstapp/Entities/game.dart';
+import 'package:firstapp/screens/home.dart';
+import 'package:firstapp/screens/library.dart';
+import 'package:firstapp/screens/signup.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -35,11 +36,13 @@ class MyApp extends StatelessWidget {
         // tested with just a hot reload.
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      initialRoute: Home.routeName,
+      // initialRoute: Signup.routeName,
       routes: {
         Library.routeName: (context) => Library(),
         Home.routeName: (context) => Home(),
         Details.routeName: (context) => Details(),
+        Signup.routeName: (context) => Signup(),
+        Buttomnavbar.routeName: (context) => Buttomnavbar(),
       },
     );
   }
